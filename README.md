@@ -4,7 +4,6 @@
 
 ### Projects
 - [SteamGiftsBot](https://github.com/Privett/steamgifts-bot) - A program for participating in giveaways on [SteamGifts](https://www.steamgifts.com/)
-- [Matrix](https://privett.github.io/Matrix/) - A bot I actively support that alerts you to game giveaways on Steam, Epic Games, and GOG.
 
 ### Skills
 - Python
